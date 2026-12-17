@@ -1,0 +1,21 @@
+# {{PROJECT_NAME}}
+
+> {{Describe who the project serves, the task it supports, and any scope limit that affects how its documentation should be read.}}
+
+Documentation scope is {{CURRENT_VERSION_OR_PRODUCT_TIER}}. Use the version policy for compatibility questions and the pricing page for current plan limits. Contact {{PUBLIC_SUPPORT_EMAIL}} for a source correction.
+
+## Getting started
+
+- [Product overview]({{CANONICAL_ORIGIN}}/): The audience, supported workflows, and links to the main product sections.
+- [Quickstart]({{CANONICAL_ORIGIN}}/docs/quickstart.md): Prerequisites and steps to produce and verify the first successful result.
+
+## Reference
+
+- [API reference]({{CANONICAL_ORIGIN}}/docs/api.md): Authentication method, request and response fields, error codes, and rate limits.
+- [Version policy]({{CANONICAL_ORIGIN}}/docs/versions.md): Supported versions, deprecation dates, and migration instructions.
+- [Pricing and limits]({{CANONICAL_ORIGIN}}/pricing): Current plans and the applicable seats, quotas, and overage rules.
+
+## Support and policies
+
+- [Support]({{CANONICAL_ORIGIN}}/support): Public contact channels and the information to include with a support request.
+- [Privacy policy]({{CANONICAL_ORIGIN}}/privacy): What data the service handles and where it describes retention and deletion.
